@@ -1,17 +1,19 @@
 # 💫 About Me:
 👋 Hi, I'm Hamad Kayani
 
-I'm a passionate Software Engineer specializing in Flutter Mobile Application Development and Node.js Backend Development. Over the past 2+ years, I've been building modern, responsive, and high-performance cross-platform applications with a strong focus on clean architecture, maintainable code, and exceptional user experiences.
+I'm a passionate Software Engineer specializing in Flutter Mobile Application Development and Node.js Backend Development. Over the past 2+ years, I've been building modern, responsive, and high-performance cross-platform mobile applications with a strong focus on clean architecture, maintainable code, and exceptional user experiences.
 
-I enjoy turning ideas into real-world products by developing intuitive mobile applications with Flutter and building secure, scalable backend services using Node.js, Express.js, and MongoDB. My experience also includes working with Firebase, REST APIs, state management solutions, authentication systems, cloud services, and third-party integrations to deliver production-ready applications.
+I enjoy turning ideas into real-world products by developing intuitive mobile applications with Flutter and building secure, scalable backend services using Node.js, Express.js, and MongoDB. My experience also includes working with Firebase, REST APIs, authentication systems, state management, cloud services, and third-party integrations to deliver production-ready applications.
 
-I believe that great software is not just about writing code—it's about solving real problems, creating meaningful user experiences, and continuously improving through learning and collaboration. I enjoy exploring new technologies, optimizing application performance, and following modern development best practices.
+I believe that great software is not just about writing code—it's about solving real-world problems, creating meaningful user experiences, and continuously improving through learning, collaboration, and innovation. I'm passionate about writing clean, scalable, and maintainable code while following modern software development best practices.
 
-I'm currently expanding my expertise in Backend Engineering, System Design, Cloud Technologies, and scalable application architecture while contributing to open-source projects and building applications that make a real impact.
+Currently, I'm expanding my expertise in Backend Engineering, System Design, Cloud Technologies, and Scalable Application Architecture, while actively building projects that enhance my technical skills and contribute to the developer community.
 
-Tech Stack: Flutter • Dart • Node.js • Express.js • MongoDB • Firebase • REST APIs • Git • GitHub
+🚀 Tech Stack
 
-"Building scalable software, writing clean code, and learning something new every day." 🚀
+Flutter • Dart • Node.js • Express.js • MongoDB • Firebase • REST APIs • Git • GitHub
+
+"Building scalable software, writing clean code, and never stopping the learning journey." 🚀
 
 
 ## 🌐 Socials:

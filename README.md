@@ -1,5 +1,15 @@
 # 💫 About Me:
-## 👋 Hey there, I'm Hamad Kayani<br><br>💻 Flutter Developer & Node.js Backend Developer<br><br>I'm passionate about building modern mobile applications and scalable backend systems.<br><br>### 🚀 Tech Stack<br>- 📱 Flutter & Dart<br>- 🟢 Node.js & Express.js<br>- 🍃 MongoDB<br>- 🔥 Firebase<br>- 🌐 REST APIs<br>- 🏗️ MVVM & Clean Architecture<br>- 🔧 Git & GitHub<br><br>### 🌱 Currently Learning<br>- Advanced Node.js<br>- System Design<br>- Docker<br>- Cloud Deployment<br><br>### 🎯 Goal<br>Building production-ready applications with clean code, great user experience, and scalable architecture.<br><br>> *"Code. Learn. Build. Repeat."*
+👋 Hi, I'm Hamad Kayani
+
+💙 Flutter & Node.js Developer | Building scalable mobile and backend applications.
+
+🚀 Passionate about creating clean, responsive, and high-performance apps using Flutter, Dart, Node.js, Express.js, MongoDB, Firebase, and REST APIs.
+
+💡 I enjoy solving real-world problems, writing clean architecture, and continuously learning modern technologies.
+
+🔭 Currently exploring Backend Development, System Design, and Cloud Technologies.
+
+📫 Let's connect and build something amazing!
 
 
 ## 🌐 Socials:

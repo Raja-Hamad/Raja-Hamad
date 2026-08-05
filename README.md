@@ -1,19 +1,15 @@
 # 💫 About Me:
 👋 Hi, I'm Hamad Kayani
 
-I'm a passionate Software Engineer specializing in Flutter Mobile Application Development and Node.js Backend Development. Over the past 3+ years, I've been building modern, responsive, and high-performance cross-platform mobile applications with a strong focus on clean architecture, maintainable code, and exceptional user experiences.
+💙 Flutter & Node.js Developer | Building scalable mobile and backend applications.
 
-I enjoy turning ideas into real-world products by developing intuitive mobile applications with Flutter and building secure, scalable backend services using Node.js, Express.js, and MongoDB. My experience also includes working with Firebase, REST APIs, authentication systems, state management, cloud services, and third-party integrations to deliver production-ready applications.
+🚀 Passionate about creating clean, responsive, and high-performance apps using Flutter, Dart, Node.js, Express.js, MongoDB, Firebase, and REST APIs.
 
-I believe that great software is not just about writing code—it's about solving real-world problems, creating meaningful user experiences, and continuously improving through learning, collaboration, and innovation. I'm passionate about writing clean, scalable, and maintainable code while following modern software development best practices.
+💡 I enjoy solving real-world problems, writing clean architecture, and continuously learning modern technologies.
 
-Currently, I'm expanding my expertise in Backend Engineering, System Design, Cloud Technologies, and Scalable Application Architecture, while actively building projects that enhance my technical skills and contribute to the developer community.
+🔭 Currently exploring Backend Development, System Design, and Cloud Technologies.
 
-🚀 Tech Stack
-
-Flutter • Dart • Node.js • Express.js • MongoDB • Firebase • REST APIs • Git • GitHub
-
-"Building scalable software, writing clean code, and never stopping the learning journey." 🚀
+📫 Let's connect and build something amazing!
 
 
 ## 🌐 Socials:
